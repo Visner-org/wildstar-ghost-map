@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Addon Name="GhostMapCombatHide" Version="0.1.0" APIVersion="16" Author="Visner-org" Description="Hides the Ghost Map while you're in combat. Type /ghostmap to turn it on or off.">
+    <Script Name="GhostMapCombatHide.lua"/>
+</Addon>
