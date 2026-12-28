@@ -1,6 +1,6 @@
 -- Ghost Map Combat Hide: takes the Ghost Map away while you fight and brings it back afterwards.
 -- It also brings it back after the big map, which always turns it off.
--- Copyright (C) 2026 Visner-org. GPL-3.0, see LICENSE.
+-- Copyright (C) 2026 Visner-org. GPL-3.0-or-later, see LICENSE.
 
 require "Apollo"
 require "GameLib"

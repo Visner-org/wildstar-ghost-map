@@ -10,14 +10,19 @@ A small WildStar add-on. The Ghost Map goes away when you enter combat and comes
 
 ## Install
 
-1. Put the `GhostMapCombatHide` folder in the game's `Addons` folder, so you get `Addons\GhostMapCombatHide\toc.xml`.
+1. Download [GhostMapCombatHide-addon.zip](https://github.com/Visner-org/wildstar-ghost-map/releases/latest/download/GhostMapCombatHide-addon.zip)
+   and unpack its `GhostMapCombatHide` folder into the game's `Addons` folder, so you get `Addons\GhostMapCombatHide\toc.xml`.
    - Windows: `%APPDATA%\NCSOFT\WildStar\Addons` (paste that in Explorer's address bar; make the folder if it isn't there).
    - Mac and Linux: the same folder inside the Wine prefix or bottle the game runs in, under
      `drive_c/users/<name>/AppData/Roaming/NCSOFT/WildStar/Addons`.
 2. If the game is open, type `/reloadui`. Otherwise, start it.
 
-It works with the game's own map. Add-ons that replace that map may not work with it.
+## Good to know
+
+- It works with the game's own map. Add-ons that replace that map may not work with it.
+- It's new, and has only been tried on the Bezgelor server. Something wrong?
+  [Open an issue](https://github.com/Visner-org/wildstar-ghost-map/issues).
 
 ## License
 
-GPL-3.0, see [LICENSE](LICENSE).
+GPL-3.0-or-later, see [LICENSE](LICENSE). A fan project: WildStar belongs to NCSOFT, which has nothing to do with this.
