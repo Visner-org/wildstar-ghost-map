@@ -9,6 +9,14 @@ local BACK_AFTER = 2 -- seconds out of combat, so it doesn't flicker between qui
 
 local GhostMapCombatHide = {}
 
+-- Only you see this. Print() would show it red, as [Debug]; the game's own replies are light blue
+local function say(text)
+    local ok = pcall(function()
+        ChatSystemLib.PostOnChannel(ChatSystemLib.ChatChannel_Command, text, "")
+    end)
+    if not ok then Print(text) end
+end
+
 function GhostMapCombatHide:new()
     -- bWanted: you have the Ghost Map on. bHidden: we took it away for a fight. bBigMap: the big map did.
     local o = { bOn = true, bInCombat = false, bWanted = false, bHidden = false, bBigMap = false }
@@ -164,11 +172,11 @@ function GhostMapCombatHide:OnSlashCommand()
         self.bBigMap = false
     end
     if not self:GetMap() then
-        Print("Ghost Map Combat Hide: can't find the game's map. Another map add-on may have replaced it.")
+        say("Ghost Map Combat Hide: can't find the game's map. Another map add-on may have replaced it.")
     elseif self.bOn then
-        Print("Ghost Map Combat Hide: on. The Ghost Map hides while you fight.")
+        say("Ghost Map Combat Hide: on. The Ghost Map hides while you fight.")
     else
-        Print("Ghost Map Combat Hide: off.")
+        say("Ghost Map Combat Hide: off.")
     end
 end
 

@@ -2,7 +2,8 @@
 local addon, handlers, printed, timers = nil, {}, "", {}
 local ghost, bigMap, fighting, loading, button = true, false, false, false, true
 require = function() end
-Print = function(s) printed = s end
+Print = function() error("red text") end
+ChatSystemLib = { ChatChannel_Command = 1, PostOnChannel = function(kind, s) assert(kind == 1, "wrong chat type") printed = s end }
 local map = { SetGhostWindow = function(_, b) ghost = b end, IsShowingGhostWindow = function() return ghost end }
 local zoneMap = { wndZoneMap = map, wndMain = { IsVisible = function() return bigMap end } }
 Apollo = {
